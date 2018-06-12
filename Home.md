@@ -17,6 +17,6 @@ In order to do that, we use :
 
 We using I2C bus communication between  the µC and the adafruit shield. and WPAN for the Xbees.
 
-Photos will be available soon -once I know how to add them 😄 -.
+Pictures will be available soon -once I know how to add them 😄 -.
 
                            _You're not the only one cursed with knowledge._
