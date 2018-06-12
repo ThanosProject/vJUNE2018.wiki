@@ -14,4 +14,4 @@ In order to do that, we use :
 * 2 zigbee,
 * 1 adafruit servo-shield.
 
-![](https://drive.google.com/drive/u/0/folders/1PEeIcvQYboru8UO0qIrRXVxv3phXjgPx)
+![](https://drive.google.com/open?id=1O0bYSptNoTOFAyCIIufjTZc35hUTR-Te)
