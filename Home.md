@@ -11,7 +11,12 @@ In order to do that, we use :
 * 15 accelerometer,3 on each finger of the glove,
 * 1 µC Nucleo401RE for the robotic hand,
 * 1 µC FRDM-KL25Z for the glove,
-* 2 zigbee,
-* 1 adafruit servo-shield.
+* 2 Xbee,
+* 1 adafruit servo-shield,
+* 2 homemade printed circuit board.
+
+We using I2C bus communication between  the µC and the adafruit shield. and WPAN for the Xbees.
+
+Photos will be available soon -once I know how to add them 😄 -.
 
                            _You're not the only one cursed with knowledge._
